@@ -19,3 +19,10 @@ To run the python script following command can be executed:<br>
 ``python build_components.py -i -a``
 * **update_component.sh** - script for executing **example.component\src\build_components.py** and copying resulted javascript file into **ostis/sc-web/client** folder.
 
+## Source files:
+
+* **example.component\src\components\example\src\example-common.js** - defines component namespace.;
+* **example.component\src\components\example\src\example-component.js** - main component source file. Defines component external language and format. Defines component listeners and functions to be executed on component update. Defines component draw window which will be shown on choosing component external language;
+* **example.component\src\components\example\src\example-paintPanel.js** - defines view of paint panel in scope of component draw window.
+
+

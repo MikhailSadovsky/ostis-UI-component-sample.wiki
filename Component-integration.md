@@ -25,6 +25,9 @@ cd ostis/scripts
 cd ostis/scripts
 ``<br>
 ``
+chmod +x update_components.sh
+``<br>
+``
 ./update_components.sh
 ``<br>
 ``

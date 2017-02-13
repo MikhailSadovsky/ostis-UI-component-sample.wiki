@@ -41,6 +41,6 @@ In new terminal tab in ostis/scripts folder (Ctrl+Shift+T):<br>
 ./run_scweb.sh
 ``<br>
 
-Open localhost:8080 in browser and choose **example_code** in external languages tab:
+Open localhost:8000 in browser and choose **example_code** in external languages tab:
 
 ![OSTIS UI component sample](http://i.imgur.com/gh8mHpp.jpg)

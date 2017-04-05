@@ -15,6 +15,10 @@ cd ostis/scripts
 
 ## Component integration
 
+* Clone repository:
+``
+git clone https://github.com/MikhailSadovsky/ostis-UI-component-sample.git
+``
 * Copy **example.component** folder into **ostis** folder
 * Copy **example_code.scs, format.scs** files into **ostis/kb** folder
 * Copy **update_component.sh** script into **ostis/scripts** folder

@@ -48,3 +48,5 @@ In new terminal tab in ostis/scripts folder (Ctrl+Shift+T):<br>
 Open localhost:8000 in browser and choose **example_code** in external languages tab:
 
 ![OSTIS UI component sample](http://i.imgur.com/iIRlZ13.jpg)
+
+[![Installation video](https://youtu.be/oGfvMB6M9k8/0.jpg)](https://youtu.be/oGfvMB6M9k8)

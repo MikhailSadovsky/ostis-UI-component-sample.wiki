@@ -29,10 +29,10 @@ git clone https://github.com/MikhailSadovsky/ostis-UI-component-sample.git
 cd ostis/scripts
 ``<br>
 ``
-chmod +x update_components.sh
+chmod +x update_component.sh
 ``<br>
 ``
-./update_components.sh
+./update_component.sh
 ``<br>
 ``
 ./build_kb.sh

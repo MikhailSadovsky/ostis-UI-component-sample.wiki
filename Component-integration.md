@@ -47,4 +47,4 @@ In new terminal tab in ostis/scripts folder (Ctrl+Shift+T):<br>
 
 Open localhost:8000 in browser and choose **example_code** in external languages tab:
 
-[![Installation video](http://i.imgur.com/iIRlZ13.jpg)](https://youtu.be/oGfvMB6M9k8)
+[![Installation video](http://i.imgur.com/iIRlZ13.jpg)]

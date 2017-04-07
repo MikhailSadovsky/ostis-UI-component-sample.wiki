@@ -49,4 +49,4 @@ Open localhost:8000 in browser and choose **example_code** in external languages
 
 [![Installation video](http://i.imgur.com/iIRlZ13.jpg)](https://www.youtube.com/watch?v=oGfvMB6M9k8)
 
-Click on the picture to watch installation video
+**Click on the picture to watch installation video**

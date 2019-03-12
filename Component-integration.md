@@ -19,23 +19,33 @@ cd ostis/scripts
 ``
 git clone https://github.com/MikhailSadovsky/ostis-UI-component-sample.git
 ``
-* Copy **example.component** folder into **ostis** folder
-* Copy **example_code.scs, format.scs** files into **ostis/kb** folder
-* Copy **update_component.sh** script into **ostis/scripts** folder
+* Copy **example** folder into **ostis/sc-web/components** folder
+* Copy **kb/example_code.scs, kb/format.scs** files into **ostis/ims.ostis.kb** folder
+* Copy **Gruntfile.js** and replace existing file into **ostis/sc-web** folder
+* Copy **components.html** and replace existing file into **ostis/sc-web/client/templates** folder
 
-## Start ostis-system with integrated component:
+## Build updated javascript files:
+
+``
+cd ostis/sc-web
+``<br>
+``
+grunt build
+``<br>
+
+## Build knowledge base:
 
 ``
 cd ostis/scripts
 ``<br>
 ``
-chmod +x update_component.sh
-``<br>
-``
-./update_component.sh
-``<br>
-``
 ./build_kb.sh
+``<br>
+
+## Start ostis-system with integrated component:
+
+``
+cd ostis/scripts
 ``<br>
 ``
 ./run_sctp.sh
@@ -47,6 +57,8 @@ In new terminal tab in ostis/scripts folder (Ctrl+Shift+T):<br>
 
 Open localhost:8000 in browser and choose **example_code** in external languages tab:
 
-[![Installation video](http://i.imgur.com/iIRlZ13.jpg)](https://www.youtube.com/watch?v=oGfvMB6M9k8)
+![New component tab](https://i.imgur.com/YpmTvdI.jpg)
 
-**Click on the picture to watch installation video**
+New sample component view:
+
+![New component view](https://i.imgur.com/aDJmSKN.jpg)

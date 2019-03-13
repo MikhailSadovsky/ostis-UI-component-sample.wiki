@@ -69,8 +69,8 @@ In such case Grunt will update the destination files automatically on the fly. U
 
 ## Source files:
 
-* **example.component\src\components\example\src\example-common.js** - defines component namespace.;
-* **example.component\src\components\example\src\example-component.js** - main component source file. <br>Defines component external language and format. <br>Defines component listeners and functions to be executed on component update. <br>Defines component draw window which will be shown on choosing component external language.
-* **example.component\src\components\example\src\example-paintPanel.js** - defines view of paint panel in scope of component draw window.
+* **example\src\example-common.js** - defines component namespace.;
+* **example\src\example-component.js** - main component source file. <br>Defines component external language and format. <br>Defines component listeners and functions to be executed on component update. <br>Defines component draw window which will be shown on choosing component external language.
+* **example\src\example-paintPanel.js** - defines view of paint panel in scope of component draw window.
 
 

@@ -4,8 +4,8 @@
 
 ``example_code <- ui_external_languages;;``
 
-* **Option 1:** This file can be copied to **ostis/ims.ostis.kb**
-* **Option 2:** Open existing **ostis/ims.ostis.kb/ui/languages/ui_external_languages.scs** and add new ui external language manually:
+* Option 1: This file can be copied to **ostis/ims.ostis.kb**
+* **Option 2:** **Please use this option** Open existing **ostis/ims.ostis.kb/ui/languages/ui_external_languages.scs** and add new ui external language manually:
 
 ``ui_external_languages -> scg_code; scs_code; example_code;;``
 
@@ -27,8 +27,8 @@
 `=> nrel_mimetype:`<br>
 	`[application/json];;`<br>
 
-* **Option 1:** This file can be copied to **ostis/ims.ostis.kb**
-* **Option 2:** Open existing **ostis/ims.ostis.kb/to_check/formats.scs** and add new format for external language manually.
+* Option 1: This file can be copied to **ostis/ims.ostis.kb**
+* **Option 2:** **Please use this option** Open existing **ostis/ims.ostis.kb/to_check/formats.scs** and add new format for external language manually.
 
 Knowldege base should be rebuild after source files update:
 
